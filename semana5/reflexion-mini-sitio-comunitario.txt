@@ -1,33 +1,13 @@
 Reflexión sobre mini-sitio comunitario – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Stiven Díaz
+Fecha: 13 de mayo de 2026
+Nombre de la rama: steven_diaz
 
 Escribe una reflexión de 8 a 10 líneas respondiendo:
 
 ¿Por qué un mini-sitio que consume una API puede ayudar a una comunidad a difundir información de forma responsable, organizada y verificable?
 
-En tu respuesta menciona al menos cinco de estas ideas:
-
-- proyecto único en GitHub
-- rama main
-- rama personal
-- git pull origin main
-- fast-forward
-- async
-- await
-- fetch
-- API
-- JSON
-- difusión responsable
-- planificación del calendario editorial
-- calendario editorial
-- revisión de fuentes
-- consistencia comunicativa
-- moderación editorial básica
-- lenguaje responsable y no estigmatizante
-- participación ciudadana
-- cultura de paz
-
 Respuesta:
+
+Un mini-sitio que consume una API puede ayudar a una comunidad porque permite mostrar información de forma más organizada, clara y fácil de consultar. Al trabajar en un proyecto único en GitHub, se mantiene un mismo espacio de trabajo, mientras la rama main puede ser actualizada por los docentes y cada estudiante avanza en su rama personal. Además, desde la Clase 22 se podrá usar git pull origin main para traer cambios nuevos, y cuando ocurre fast-forward significa que la actualización se hizo de manera directa y sin conflictos. En la parte técnica, fetch permite consultar la API, async y await ayudan a esperar la respuesta, y los datos llegan en formato JSON para luego mostrarse en la página. Esto facilita que la información del mini-sitio no esté desordenada, sino conectada con datos que se pueden revisar. También ayuda a la difusión responsable, porque el calendario editorial permite planear qué se publica, cuándo, con qué propósito y para qué público. La revisión de fuentes, la consistencia comunicativa y la moderación editorial básica evitan publicar rumores o información sin verificar. Por último, el uso de lenguaje responsable y no estigmatizante fortalece la participación ciudadana y aporta a una cultura de paz dentro de la comunidad.

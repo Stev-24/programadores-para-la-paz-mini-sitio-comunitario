@@ -1,8 +1,8 @@
-Pruebas del mini-sitio y API – Clase 21
+Pruebas del mini-sitio y la API – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Stiven Díaz
+Fecha: 13 de mayo de 2026
+Nombre de la rama: steven_diaz
 
 Prueba 1: Abrir mini-sitio
 
@@ -13,9 +13,10 @@ Resultado esperado:
 El navegador muestra el mini-sitio comunitario.
 
 Resultado observado:
+El navegador abrió correctamente el mini-sitio comunitario en localhost:3000. Se pudo visualizar la página principal del proyecto.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Sí, funcionó correctamente.
 
 Prueba 2: Cargar mensajes
 
@@ -26,9 +27,10 @@ Resultado esperado:
 Aparecen mensajes comunitarios con título, mensaje, categoría, audiencia, tono, llamado a la acción y fuente.
 
 Resultado observado:
+Al hacer clic en Cargar mensajes, el mini-sitio mostró los mensajes comunitarios cargados desde la API. La información apareció organizada en la página.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Sí, funcionó correctamente.
 
 Prueba 3: Cargar calendario editorial
 
@@ -39,9 +41,10 @@ Resultado esperado:
 Aparecen 6 piezas del calendario editorial.
 
 Resultado observado:
+Al hacer clic en Cargar calendario, aparecieron las piezas del calendario editorial en el mini-sitio. Esto permitió comprobar que la página estaba consultando correctamente la información del archivo de datos.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Sí, funcionó correctamente.
 
 Prueba 4: Ruta directa de mensajes
 
@@ -49,6 +52,7 @@ Ruta:
 http://localhost:3000/api/mensajes
 
 Resultado observado:
+La ruta abrió correctamente y mostró la información de los mensajes en formato JSON, con llaves, corchetes y datos organizados. Esto demuestra que la API de mensajes está funcionando.
 
 Prueba 5: Ruta directa de calendario
 
@@ -56,8 +60,9 @@ Ruta:
 http://localhost:3000/api/calendario
 
 Resultado observado:
+La ruta abrió correctamente y mostró la información del calendario editorial en formato JSON. Esto demuestra que la API del calendario está funcionando.
 
 Conclusión:
 ¿Qué prueba te ayudó más a entender cómo el mini-sitio consume la API?
 
-Respuesta:
+Respuesta: La prueba que más me ayudó fue abrir las rutas directas de la API, especialmente /api/mensajes y /api/calendario, porque pude ver que el servidor entrega datos en formato JSON. Luego, al usar los botones del mini-sitio, entendí que la página toma esos datos con fetch, espera la respuesta con async y await, y después los muestra de una forma más visual para el usuario.

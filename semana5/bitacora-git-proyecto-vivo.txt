@@ -1,61 +1,61 @@
 Bitácora Git del proyecto vivo – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Stiven Díaz
+Fecha: 13 de mayo de 2026
+Nombre de la rama: steven_diaz
 
 1. Nombre del repositorio único de Semana 5:
 
-Respuesta:
+Respuesta: programadores-para-la-paz-mini-sitio-comunitario
 
 2. ¿Qué rama actualizan los docentes?
 
-Respuesta:
+Respuesta: Los docentes actualizan la rama main.
 
 3. ¿Qué rama usa cada estudiante para trabajar?
 
-Respuesta:
+Respuesta: Cada estudiante trabaja en su propia rama personal. En mi caso, la rama es steven_diaz.
 
 4. Comando usado para clonar el repositorio:
 
-Respuesta:
+Respuesta: git clone https://github.com/Stev-24/programadores-para-la-paz-mini-sitio-comunitario.git
 
 5. Comando usado para entrar a la carpeta del proyecto:
 
-Respuesta:
+Respuesta: cd programadores-para-la-paz-mini-sitio-comunitario
 
 6. Comando usado para crear tu rama personal:
 
-Respuesta:
+Respuesta: git checkout -b steven_diaz
 
 7. Comando usado para verificar la rama actual:
 
-Respuesta:
+Respuesta: git branch
 
 8. Comando que se usará desde la Clase 22 para traer cambios de main:
 
-Respuesta:
+Respuesta: git pull origin main
 
 9. Explica con tus palabras qué significa fast-forward:
 
-Respuesta:
+Respuesta: Fast-forward significa que Git pudo actualizar mi rama con los cambios nuevos de main de forma directa, sin generar conflicto. Es decir, Git avanzó mi rama porque los cambios del proyecto base no chocaban con los cambios que yo había hecho.
 
 10. ¿Por qué no se debe trabajar directamente en main?
 
-Respuesta:
+Respuesta: No se debe trabajar directamente en main porque esa es la rama base que actualizan los docentes. Si cada estudiante trabaja en main, se pueden mezclar cambios, generar errores o perder el orden del proyecto. Por eso cada estudiante debe trabajar en su propia rama personal.
 
 11. Comando usado para revisar cambios al final:
 
-Respuesta:
+Respuesta: git status
 
 12. Comando usado para agregar cambios:
 
-Respuesta:
+Respuesta: git add .
 
 13. Comando usado para crear commit:
 
-Respuesta:
+Respuesta: git commit -m "Clase 21 inicio proyecto unico mini sitio"
 
 14. Comando usado para publicar tu rama:
 
-Respuesta:
+Respuesta: git push -u origin steven_diaz

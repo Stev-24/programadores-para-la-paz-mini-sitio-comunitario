@@ -1,123 +1,123 @@
 Calendario editorial de 2 semanas – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Stiven Díaz
+Fecha: 13 de mayo de 2026
+Nombre de la rama: steven_diaz
 
 Tema general de la campaña comunitaria:
 
-Respuesta:
+Respuesta: Cultura de paz, comunicación responsable y participación comunitaria en entornos digitales.
 
 Pieza 1
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 1
+Día: Lunes
+Fecha: 13 de mayo de 2026
+Tema: Difusión responsable de información
+Tipo de pieza: Publicación informativa
+Canal: Mini-sitio comunitario
+Público objetivo: Estudiantes y comunidad educativa
+Propósito: Invitar a la comunidad a verificar la información antes de compartirla.
+Responsable: Stiven Díaz
+Mensaje: Antes de compartir una noticia, revisa la fuente, la fecha y el propósito del mensaje. Informar también es una forma de cuidar a la comunidad.
+Tono: Claro, preventivo y respetuoso.
+Llamado a la acción: Verifica antes de compartir.
+Fuente o criterio de verificación: Revisar que la información provenga de una fuente confiable, actualizada y relacionada con el tema.
+Observaciones editoriales: Evitar mensajes alarmistas o que generen confusión.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí, porque promueve el cuidado de la información sin señalar ni culpar a ninguna persona o grupo.
 
 Pieza 2
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 1
+Día: Miércoles
+Fecha: 15 de mayo de 2026
+Tema: Comunicación respetuosa en redes sociales
+Tipo de pieza: Consejo breve
+Canal: Mini-sitio comunitario
+Público objetivo: Estudiantes
+Propósito: Promover una comunicación digital basada en el respeto y la empatía.
+Responsable: Stiven Díaz
+Mensaje: En internet también convivimos. Antes de comentar, piensa si tus palabras ayudan, informan o pueden afectar a otra persona.
+Tono: Cercano, reflexivo y formativo.
+Llamado a la acción: Escribe con respeto y piensa antes de publicar.
+Fuente o criterio de verificación: Revisar que el mensaje sea claro, respetuoso y coherente con la cultura de paz.
+Observaciones editoriales: Usar un lenguaje sencillo y comprensible para todos.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí, porque invita a la reflexión sin usar insultos, prejuicios o generalizaciones.
 
 Pieza 3
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 1
+Día: Viernes
+Fecha: 17 de mayo de 2026
+Tema: Participación comunitaria
+Tipo de pieza: Invitación comunitaria
+Canal: Mini-sitio comunitario
+Público objetivo: Estudiantes, familias y docentes
+Propósito: Motivar la participación activa en acciones que fortalezcan la convivencia.
+Responsable: Stiven Díaz
+Mensaje: Una comunidad mejora cuando todos participan. Tus ideas, propuestas y acciones pueden ayudar a construir un entorno más respetuoso y solidario.
+Tono: Motivador, positivo y comunitario.
+Llamado a la acción: Participa y comparte propuestas que ayuden a la comunidad.
+Fuente o criterio de verificación: Confirmar que la invitación sea clara, incluyente y adecuada para el público.
+Observaciones editoriales: Evitar mensajes excluyentes o que hagan sentir que solo algunas personas pueden participar.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí, porque reconoce la participación de todos sin excluir a ningún grupo.
 
 Pieza 4
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 2
+Día: Lunes
+Fecha: 20 de mayo de 2026
+Tema: Revisión de fuentes
+Tipo de pieza: Infografía textual
+Canal: Mini-sitio comunitario
+Público objetivo: Comunidad educativa
+Propósito: Enseñar pasos básicos para revisar si una información es confiable.
+Responsable: Stiven Díaz
+Mensaje: Para revisar una información, identifica quién la publica, cuándo fue publicada, qué intención tiene y si otros medios confiables también la confirman.
+Tono: Educativo, claro y práctico.
+Llamado a la acción: Aplica estos pasos antes de creer o compartir una información.
+Fuente o criterio de verificación: Comparar la información con fuentes oficiales o medios reconocidos.
+Observaciones editoriales: Presentar los pasos de forma sencilla para que sean fáciles de aplicar.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí, porque orienta sobre el manejo responsable de la información sin ridiculizar a quienes se equivocan.
 
 Pieza 5
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 2
+Día: Miércoles
+Fecha: 22 de mayo de 2026
+Tema: Prevención de rumores
+Tipo de pieza: Mensaje preventivo
+Canal: Mini-sitio comunitario
+Público objetivo: Estudiantes y familias
+Propósito: Evitar la difusión de rumores que puedan afectar la convivencia.
+Responsable: Stiven Díaz
+Mensaje: Un rumor puede causar daño aunque parezca pequeño. Si no tienes certeza de algo, no lo compartas. Busca orientación y verifica la información.
+Tono: Preventivo, cuidadoso y respetuoso.
+Llamado a la acción: No compartas información sin confirmar.
+Fuente o criterio de verificación: Confirmar la información con fuentes directas, responsables o institucionales.
+Observaciones editoriales: Evitar expresiones que generen miedo o señalamientos.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí, porque previene el daño sin señalar a personas específicas.
 
 Pieza 6
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 2
+Día: Viernes
+Fecha: 24 de mayo de 2026
+Tema: Cultura de paz en la comunicación digital
+Tipo de pieza: Reflexión final de campaña
+Canal: Mini-sitio comunitario
+Público objetivo: Comunidad educativa
+Propósito: Cerrar la campaña resaltando la relación entre comunicación, respeto y cultura de paz.
+Responsable: Stiven Díaz
+Mensaje: La cultura de paz también se construye con lo que publicamos, comentamos y compartimos. Comunicar con respeto ayuda a fortalecer la convivencia.
+Tono: Reflexivo, positivo y formativo.
+Llamado a la acción: Usa la comunicación digital para construir convivencia y no para generar conflicto.
+Fuente o criterio de verificación: Revisar que el mensaje sea coherente con la difusión responsable, la convivencia y la participación comunitaria.
+Observaciones editoriales: Mantener un cierre positivo y orientado a la acción.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí, porque promueve el respeto, la convivencia y la responsabilidad digital sin discriminar ni culpar.

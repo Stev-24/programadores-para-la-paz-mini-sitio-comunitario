@@ -1,47 +1,47 @@
 Conceptos básicos de async y await – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Stiven Díaz
+Fecha: 13 de mayo de 2026
+Nombre de la rama: steven_diaz
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una promesa en JavaScript?
 
-Respuesta:
+Respuesta: Una promesa en JavaScript es una forma de manejar algo que no ocurre de inmediato, sino que necesita esperar una respuesta. Por ejemplo, cuando la página pide datos al servidor, la promesa representa esa espera hasta que la información llegue o hasta que ocurra un error.
 
 2. ¿Qué significa async?
 
-Respuesta:
+Respuesta: Async significa que una función puede trabajar con procesos que toman tiempo, como consultar información de una API. Sirve para que dentro de esa función se pueda usar await y esperar respuestas sin bloquear todo el programa.
 
 3. ¿Qué significa await?
 
-Respuesta:
+Respuesta: Await significa esperar. Se usa para que JavaScript espere la respuesta de una promesa antes de continuar con la siguiente línea de código. En esta práctica, await permite esperar la respuesta de fetch y luego convertirla en datos JSON.
 
 4. ¿Por qué fetch devuelve una promesa?
 
-Respuesta:
+Respuesta: Fetch devuelve una promesa porque cuando se consulta una API no se obtiene la respuesta de inmediato. El navegador necesita enviar la solicitud al servidor, esperar la respuesta y luego procesar los datos. Por eso fetch trabaja como una promesa.
 
 5. ¿Qué diferencia viste entre .then() y async/await?
 
-Respuesta:
+Respuesta: Con .then() se encadenan instrucciones para manejar la respuesta cuando llegue. En cambio, con async/await el código se lee de forma más ordenada, como si fuera paso a paso: primero se espera la respuesta y luego se procesa la información.
 
 6. ¿Qué hace try en esta práctica?
 
-Respuesta:
+Respuesta: Try intenta ejecutar el código principal, por ejemplo cargar los mensajes o el calendario desde la API. Si todo funciona correctamente, muestra o procesa los datos recibidos.
 
 7. ¿Qué hace catch en esta práctica?
 
-Respuesta:
+Respuesta: Catch se ejecuta cuando ocurre un error dentro del try. En esta práctica sirve para mostrar un mensaje si no fue posible cargar los mensajes o el calendario editorial.
 
 8. ¿Qué ruta se usa para cargar mensajes?
 
-Respuesta:
+Respuesta: La ruta usada para cargar mensajes es /api/mensajes.
 
 9. ¿Qué ruta se usa para cargar calendario editorial?
 
-Respuesta:
+Respuesta: La ruta usada para cargar el calendario editorial es /api/calendario.
 
 10. ¿Cómo ayuda async y await a leer mejor el código?
 
-Respuesta:
+Respuesta: Async y await ayudan a leer mejor el código porque permiten escribir las instrucciones en orden, como una secuencia clara. Primero se pide la información, luego se espera la respuesta y después se convierte en datos. Esto facilita entender qué hace cada parte del programa.
