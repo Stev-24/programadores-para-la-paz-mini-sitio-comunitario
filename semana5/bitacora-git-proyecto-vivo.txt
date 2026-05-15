@@ -59,3 +59,13 @@ Respuesta: git commit -m "Clase 21 inicio proyecto unico mini sitio"
 14. Comando usado para publicar tu rama:
 
 Respuesta: git push -u origin steven_diaz
+
+Actualización Clase 22 – Tablero de mensajes y accesibilidad visual
+
+En la Clase 22 continué trabajando sobre el mismo repositorio único de la Semana 5, sin volver a clonar el proyecto. Primero verifiqué el estado del repositorio con git status. Luego cambié a la rama main con git checkout main y actualicé el proyecto con git pull --ff-only origin main. En este caso, Git indicó que el proyecto ya estaba actualizado.
+
+Después regresé a mi rama personal steven_diaz con git checkout steven_diaz e incorporé los cambios de main usando git merge main. También verifiqué que seguía trabajando en mi rama personal y no directamente en main.
+
+En la parte del mini-sitio, revisé los archivos public/index.html, public/app.js y public/styles.css. Como no existía el archivo styles.css, lo creé dentro de la carpeta public y lo conecté con index.html mediante la línea <link rel="stylesheet" href="styles.css">. También modifiqué un texto visible del tablero para presentarlo como una vitrina comunitaria clara, responsable y útil para la comunidad.
+
+Esta clase me permitió entender que el tablero de mensajes no solo debe funcionar técnicamente, sino que también debe ser claro, legible, accesible y cuidadoso con los datos que muestra públicamente.

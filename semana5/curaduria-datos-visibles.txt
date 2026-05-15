@@ -1,0 +1,45 @@
+Curaduría de datos visibles – Clase 22
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 14 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+1. ¿Qué significa curar información antes de publicarla?
+
+Respuesta: Curar información significa revisar, seleccionar y organizar los datos antes de mostrarlos públicamente. No se trata solo de publicar todo lo que existe, sino de decidir qué información es útil, clara, necesaria y responsable para la comunidad.
+
+2. ¿Por qué un tablero comunitario no debe mostrar todos los datos del archivo JSON?
+
+Respuesta: Porque algunos datos pueden ser internos o innecesarios para el público. El tablero debe mostrar solo lo que ayude a entender el mensaje, sin exponer información privada, sensible o que pueda generar confusión.
+
+3. ¿Qué datos sí se pueden mostrar en la vista pública?
+
+Respuesta: Se pueden mostrar datos como el título, el mensaje, la categoría, la audiencia, el tono, el llamado a la acción y la fuente, porque ayudan a comprender el contenido y verificar su propósito.
+
+4. ¿Qué datos deberían reservarse para revisión interna?
+
+Respuesta: Se deberían reservar datos como responsable interno, observaciones editoriales, estado interno o comentarios de revisión, porque son útiles para organizar el trabajo, pero no necesariamente deben aparecer en la vista pública.
+
+5. ¿Por qué es importante la minimización de datos visibles?
+
+Respuesta: Es importante porque protege la privacidad, evita saturar la página con información innecesaria y permite que la comunidad se concentre en el mensaje principal.
+
+6. ¿Cómo se relaciona la curaduría de datos con la difusión responsable?
+
+Respuesta: Se relaciona porque una publicación responsable no solo debe ser clara, sino también cuidadosa con lo que muestra. Curar los datos ayuda a evitar rumores, exposición innecesaria, confusión o mensajes sin verificar.
+
+7. ¿Cómo ayuda el tablero a organizar mejor los mensajes comunitarios?
+
+Respuesta: El tablero ayuda porque funciona como una vitrina comunitaria. Allí los mensajes pueden presentarse de forma ordenada, legible y con una intención clara para que la comunidad los entienda mejor.
+
+8. ¿Qué riesgo existe si se publica información sin revisar?
+
+Respuesta: Puede generarse desinformación, confusión, exposición de datos innecesarios o afectación a la convivencia. Por eso cada mensaje debe revisarse antes de publicarse.
+
+9. ¿Qué criterios se deben tener en cuenta antes de mostrar un mensaje?
+
+Respuesta: Se debe revisar si el mensaje es claro, útil, respetuoso, verificable, necesario y adecuado para el público al que va dirigido.
+
+10. Conclusión personal:
+
+Respuesta: La curaduría de datos visibles es importante porque permite que el mini-sitio no sea solo una página con información, sino un espacio responsable para comunicar. Un tablero comunitario debe mostrar lo necesario, cuidar la privacidad, mantener claridad visual y aportar a la confianza de la comunidad.

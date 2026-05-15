@@ -1,0 +1,79 @@
+Checklist de accesibilidad y seguridad visual – Clase 22
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 14 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+Marca SÍ o NO y explica brevemente.
+
+1. Accesibilidad mínima
+
+¿El tablero tiene títulos claros que ayudan a entender cada sección?
+
+Respuesta: Sí. El tablero cuenta con títulos claros, como “Tablero de mensajes comunitarios”, lo cual permite identificar fácilmente la función de la sección.
+
+2. Legibilidad
+
+¿El texto se puede leer con facilidad?
+
+Respuesta: Sí. El texto es breve, claro y está organizado en secciones, lo que facilita su lectura y comprensión.
+
+3. Claridad de presentación
+
+¿La información aparece organizada y no se ve desordenada?
+
+Respuesta: Sí. La información está distribuida por secciones y el tablero permite ubicar los mensajes en un espacio específico.
+
+4. Jerarquía visual
+
+¿Los títulos, párrafos y botones se diferencian visualmente?
+
+Respuesta: Sí. Los títulos se presentan con mayor importancia, los párrafos explican la información y los botones permiten realizar acciones concretas.
+
+5. Contraste suficiente
+
+¿Los colores permiten distinguir el texto del fondo?
+
+Respuesta: Sí. Se usaron colores de fondo y texto que permiten una lectura clara y evitan confusión visual.
+
+6. Lenguaje claro
+
+¿El mensaje usa palabras sencillas para una comunidad general?
+
+Respuesta: Sí. El lenguaje es sencillo, directo y comprensible para estudiantes, familias y docentes.
+
+7. Organización visual coherente
+
+¿Las secciones mantienen un orden lógico?
+
+Respuesta: Sí. Primero se presenta el mini-sitio, luego el proyecto vivo, después el tablero de mensajes, el calendario editorial y la difusión responsable.
+
+8. Seguridad visual
+
+¿La página evita saturar al usuario con demasiada información o elementos innecesarios?
+
+Respuesta: Sí. La página muestra solo la información necesaria y mantiene una estructura sencilla para evitar saturación.
+
+9. Minimización de datos visibles
+
+¿El tablero evita mostrar datos personales innecesarios?
+
+Respuesta: Sí. El tablero no muestra datos privados ni información sensible; solo presenta mensajes comunitarios y datos necesarios para comprenderlos.
+
+10. Moderación editorial básica
+
+¿Los mensajes deberían revisarse antes de publicarse?
+
+Respuesta: Sí. Antes de publicar cualquier mensaje, debe revisarse que sea claro, útil, respetuoso y que no contenga información confusa o sin verificar.
+
+11. Lenguaje responsable y no estigmatizante
+
+¿El contenido evita insultos, prejuicios, señalamientos o expresiones alarmistas?
+
+Respuesta: Sí. El contenido usa un lenguaje respetuoso, preventivo y comunitario, sin señalar ni discriminar a ninguna persona o grupo.
+
+12. Función comunitaria del tablero
+
+¿El tablero funciona como una vitrina comunitaria clara y responsable?
+
+Respuesta: Sí. El tablero permite mostrar mensajes importantes para la comunidad de manera organizada, legible y responsable.

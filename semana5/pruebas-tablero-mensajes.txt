@@ -1,0 +1,78 @@
+Pruebas del tablero de mensajes – Clase 22
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 14 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+Prueba 1: Actualización del proyecto vivo
+
+Acción:
+Se cambió a la rama main, se ejecutó git pull --ff-only origin main, luego se regresó a la rama personal steven_diaz y se ejecutó git merge main.
+
+Resultado esperado:
+El proyecto local queda actualizado con los cambios disponibles en main y la rama personal incorpora esos cambios.
+
+Resultado observado:
+El sistema mostró que el proyecto ya estaba actualizado. Al hacer merge con main, también indicó que no había cambios nuevos por integrar.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 2: Abrir mini-sitio
+
+Dirección:
+http://localhost:3000
+
+Resultado esperado:
+El navegador muestra el mini-sitio comunitario.
+
+Resultado observado:
+El mini-sitio abrió correctamente en el navegador desde localhost:3000.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 3: Cargar mensajes
+
+Acción:
+Hacer clic en el botón Cargar mensajes.
+
+Resultado esperado:
+Aparecen los mensajes comunitarios en el tablero, organizados de forma clara y legible.
+
+Resultado observado:
+Los mensajes comunitarios se cargaron correctamente en el mini-sitio. La sección funciona como un tablero o vitrina comunitaria.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 4: Cargar calendario
+
+Acción:
+Hacer clic en el botón Cargar calendario.
+
+Resultado esperado:
+Aparecen las piezas del calendario editorial.
+
+Resultado observado:
+El calendario editorial se cargó correctamente y mostró las piezas disponibles.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 5: Revisión del texto visible del tablero
+
+Acción:
+Se modificó un texto visible en public/index.html para presentar la sección como un tablero de mensajes comunitarios.
+
+Resultado esperado:
+El nuevo texto aparece en la página principal al recargar el navegador.
+
+Resultado observado:
+El texto modificado apareció correctamente en la página, mostrando la sección como una vitrina comunitaria para mensajes claros, responsables y útiles.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Conclusión:
+Esta prueba me ayudó a comprender que el tablero de mensajes no solo muestra información, sino que también debe organizarla de forma clara, legible y segura para la comunidad. Además, entendí que el diseño visual y el contenido público deben pensarse con responsabilidad.
