@@ -1,0 +1,63 @@
+Checklist de API propia – Clase 23
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 15 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+Marca SÍ o NO y explica brevemente.
+
+1. ¿El proyecto tiene una API propia?
+
+Respuesta: Sí. El proyecto tiene una API propia porque server.js define rutas que entregan datos al frontend, como /api/mensajes, /api/calendario y /api/resumen.
+
+2. ¿El backend expone rutas para consultar información?
+
+Respuesta: Sí. El backend expone rutas GET que permiten consultar mensajes comunitarios, calendario editorial y resumen del proyecto.
+
+3. ¿La ruta /api/mensajes funciona correctamente?
+
+Respuesta: Sí. La ruta /api/mensajes responde con los datos de los mensajes comunitarios en formato JSON.
+
+4. ¿La ruta /api/calendario funciona correctamente?
+
+Respuesta: Sí. La ruta /api/calendario responde con las piezas del calendario editorial en formato JSON.
+
+5. ¿La ruta /api/resumen funciona correctamente?
+
+Respuesta: Sí. Después de corregir el orden de la ruta en server.js y reiniciar el servidor, /api/resumen funcionó correctamente y mostró el resumen del proyecto.
+
+6. ¿El frontend consulta las rutas usando fetch?
+
+Respuesta: Sí. El archivo public/app.js usa fetch para consultar las rutas de la API propia, como /api/mensajes, /api/calendario y /api/resumen.
+
+7. ¿El código usa async y await para esperar las respuestas?
+
+Respuesta: Sí. Las funciones del frontend usan async y await para esperar la respuesta del servidor antes de convertirla en datos JSON.
+
+8. ¿La respuesta se convierte con respuesta.json()?
+
+Respuesta: Sí. Después de usar fetch, el código convierte la respuesta con respuesta.json() para poder trabajar los datos en JavaScript.
+
+9. ¿Los datos se muestran dinámicamente en la página?
+
+Respuesta: Sí. Los datos no se escriben directamente en el HTML, sino que se cargan desde la API y se muestran mediante tarjetas o secciones generadas desde JavaScript.
+
+10. ¿El contenido mostrado coincide con los datos de la API?
+
+Respuesta: Sí. Al comparar las rutas directas con lo que aparece en el tablero, se evidencia que la información mostrada viene de los datos entregados por la API.
+
+11. ¿Se reinició el servidor después de modificar server.js?
+
+Respuesta: Sí. Fue necesario reiniciar el servidor para que la nueva ruta /api/resumen quedara disponible.
+
+12. ¿Se identificaron errores durante la prueba?
+
+Respuesta: Sí. Se presentaron errores como una constante duplicada en app.js, una ruta /api/resumen que inicialmente daba 404 y el puerto 3000 ocupado por terminales abiertas. Estos errores fueron revisados y corregidos.
+
+13. ¿La API propia ayuda a organizar mejor el proyecto?
+
+Respuesta: Sí. La API propia permite separar los datos, la lógica del servidor y la parte visual del sitio, haciendo que el proyecto sea más organizado y fácil de revisar.
+
+14. ¿La integración Frontend-Backend quedó comprobada?
+
+Respuesta: Sí. Quedó comprobada porque el backend entrega datos JSON y el frontend los consulta con fetch para mostrarlos en pantalla.

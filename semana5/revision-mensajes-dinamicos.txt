@@ -1,0 +1,45 @@
+Revisión de mensajes dinámicos – Clase 23
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 15 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+1. ¿Qué significa que un mensaje sea dinámico?
+
+Respuesta: Un mensaje dinámico es un contenido que no está escrito directamente en el HTML, sino que se carga desde una fuente de datos. En este proyecto, los mensajes vienen del archivo data/mensajes.json, el backend los entrega por la ruta /api/mensajes y el frontend los muestra en el tablero.
+
+2. ¿Desde dónde se cargan los mensajes comunitarios?
+
+Respuesta: Los mensajes se cargan desde data/mensajes.json. Luego server.js los lee y los entrega mediante la ruta GET /api/mensajes.
+
+3. ¿Cómo llegan los mensajes al tablero?
+
+Respuesta: Los mensajes llegan al tablero cuando public/app.js usa fetch("/api/mensajes"), espera la respuesta con await, convierte la información con respuesta.json() y crea tarjetas visibles en la página.
+
+4. ¿Qué diferencia hay entre escribir mensajes fijos en HTML y cargarlos desde una API?
+
+Respuesta: Si los mensajes se escriben directamente en HTML, quedan fijos en la página. En cambio, cuando se cargan desde una API, pueden actualizarse desde los datos del proyecto y mostrarse dinámicamente sin escribir cada mensaje manualmente en el HTML.
+
+5. ¿Los mensajes visibles mantienen claridad para la comunidad?
+
+Respuesta: Sí. Los mensajes se presentan en tarjetas, con una organización visual clara y un lenguaje comprensible para la comunidad.
+
+6. ¿Los mensajes mantienen criterios de comunicación responsable?
+
+Respuesta: Sí. Los mensajes buscan informar de manera clara, útil y respetuosa, evitando confusión, alarmismo o señalamientos innecesarios.
+
+7. ¿Los mensajes muestran datos necesarios o datos excesivos?
+
+Respuesta: Los mensajes muestran datos necesarios para comprender la información, como título, mensaje, categoría, audiencia, tono, llamado a la acción y fuente. No deberían mostrar datos internos o información personal innecesaria.
+
+8. ¿Por qué es importante revisar los mensajes dinámicos antes de publicarlos?
+
+Respuesta: Es importante porque aunque los mensajes se carguen automáticamente desde una API, siguen siendo información pública para la comunidad. Por eso deben revisarse para evitar errores, rumores, lenguaje inadecuado o datos que no deberían mostrarse.
+
+9. ¿Qué relación hay entre mensajes dinámicos y moderación editorial básica?
+
+Respuesta: La relación es que los mensajes dinámicos también necesitan revisión antes de mostrarse. La moderación editorial básica permite decidir si un mensaje está listo para publicarse o si requiere ajustes de claridad, fuente, tono o lenguaje.
+
+10. Conclusión:
+
+Respuesta: Los mensajes dinámicos permiten que el mini-sitio sea más organizado y flexible, porque la información se carga desde datos y no queda fija en el HTML. Sin embargo, esto exige mayor responsabilidad editorial, ya que cada mensaje debe ser claro, verificable, respetuoso y adecuado para la comunidad.

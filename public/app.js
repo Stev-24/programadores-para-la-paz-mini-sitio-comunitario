@@ -1,8 +1,10 @@
 const btnMensajes = document.getElementById("btnMensajes")
 const btnCalendario = document.getElementById("btnCalendario")
+const btnResumen = document.getElementById("btnResumen")
 
 const contenedorMensajes = document.getElementById("contenedorMensajes")
 const contenedorCalendario = document.getElementById("contenedorCalendario")
+const contenedorResumen = document.getElementById("contenedorResumen")
 
 btnMensajes.addEventListener("click", () => {
   cargarMensajes()
@@ -10,6 +12,10 @@ btnMensajes.addEventListener("click", () => {
 
 btnCalendario.addEventListener("click", () => {
   cargarCalendario()
+})
+
+btnResumen.addEventListener("click", () => {
+  cargarResumen()
 })
 
 async function cargarMensajes() {
@@ -72,5 +78,29 @@ async function cargarCalendario() {
     }
   } catch (error) {
     contenedorCalendario.textContent = "No fue posible cargar el calendario editorial. Revisa que el servidor esté funcionando."
+  }
+}
+
+async function cargarResumen() {
+  try {
+    const respuesta = await fetch("/api/resumen")
+    const resumen = await respuesta.json()
+
+    contenedorResumen.innerHTML = ""
+
+    const tarjeta = document.createElement("article")
+    tarjeta.classList.add("tarjeta-mensaje")
+
+    tarjeta.innerHTML = `
+      <h3>Resumen del proyecto comunitario</h3>
+      <p><strong>Total de mensajes:</strong> ${resumen.totalMensajes}</p>
+      <p><strong>Total de piezas del calendario:</strong> ${resumen.totalPiezasCalendario}</p>
+      <p><strong>Categorías:</strong> ${resumen.categoriasMensajes.join(", ")}</p>
+      <p>${resumen.mensaje}</p>
+    `
+
+    contenedorResumen.appendChild(tarjeta)
+  } catch (error) {
+    contenedorResumen.innerHTML = "No fue posible cargar el resumen del proyecto."
   }
 }

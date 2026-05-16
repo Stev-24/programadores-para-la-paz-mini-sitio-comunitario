@@ -1,0 +1,13 @@
+Reflexión sobre integración Frontend-Backend – Clase 23
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 15 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+Escribe una reflexión de 8 a 10 líneas respondiendo:
+
+¿Por qué es importante que el frontend y el backend se integren correctamente en un mini-sitio comunitario?
+
+Respuesta:
+
+La integración entre frontend y backend es importante porque permite que el mini-sitio no dependa solo de textos escritos directamente en la página, sino que pueda consultar datos reales desde una API propia. En este proyecto, el backend entrega información mediante rutas como /api/mensajes, /api/calendario y /api/resumen, mientras el frontend las consulta usando fetch, async y await. Esto permite que los mensajes comunitarios, el calendario editorial y el resumen se muestren de forma dinámica en el tablero. También ayuda a organizar mejor el proyecto, porque los datos están en archivos JSON, la lógica del servidor está en server.js y la visualización se maneja desde index.html, styles.css y app.js. Si esta integración falla, los botones no cargan información o las rutas pueden mostrar errores. Por eso es importante probar las rutas directas y luego verificar que los datos aparezcan correctamente en pantalla. Además, cuando la información se muestra dinámicamente, se debe mantener una revisión editorial responsable. En conclusión, una buena integración Frontend-Backend permite que el mini-sitio sea funcional, organizado, verificable y útil para la comunidad.

@@ -1,0 +1,84 @@
+Mapa de flujo Frontend-Backend – Clase 23
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 15 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+1. ¿Qué es el frontend en este proyecto?
+
+Respuesta: El frontend es la parte visual del mini-sitio, es decir, lo que la persona ve y usa en el navegador. En este proyecto se relaciona principalmente con los archivos public/index.html, public/styles.css y public/app.js.
+
+2. ¿Qué es el backend en este proyecto?
+
+Respuesta: El backend es la parte que responde solicitudes, lee los datos del proyecto y entrega información al frontend. En este proyecto se relaciona principalmente con server.js y con los archivos JSON que están en la carpeta data.
+
+3. ¿Qué es una API propia?
+
+Respuesta: Una API propia es un conjunto de rutas creadas dentro del mismo proyecto para entregar datos. En este caso, las rutas /api/mensajes, /api/calendario y /api/resumen permiten que el frontend consulte información del backend.
+
+4. Mapa del flujo de mensajes:
+
+data/mensajes.json
+↓
+server.js
+↓
+GET /api/mensajes
+↓
+fetch("/api/mensajes")
+↓
+public/app.js
+↓
+tarjetas en el tablero de mensajes
+
+Explicación:
+Los mensajes están guardados en data/mensajes.json. El servidor, mediante server.js, lee ese archivo y responde por la ruta /api/mensajes. Luego, el frontend usa fetch para consultar esa ruta, convierte la respuesta en JSON y muestra los mensajes en tarjetas dentro del tablero.
+
+5. Mapa del flujo del calendario editorial:
+
+data/calendario-editorial.json
+↓
+server.js
+↓
+GET /api/calendario
+↓
+fetch("/api/calendario")
+↓
+public/app.js
+↓
+piezas visibles del calendario editorial
+
+Explicación:
+Las piezas del calendario editorial están guardadas en data/calendario-editorial.json. El backend las entrega mediante la ruta /api/calendario y el frontend las muestra dinámicamente en la página cuando se hace clic en el botón Cargar calendario.
+
+6. Mapa del flujo del resumen:
+
+data/mensajes.json + data/calendario-editorial.json
+↓
+server.js
+↓
+GET /api/resumen
+↓
+fetch("/api/resumen")
+↓
+public/app.js
+↓
+tarjeta de resumen del proyecto comunitario
+
+Explicación:
+El resumen se genera desde el backend usando información de los mensajes y del calendario editorial. La ruta /api/resumen entrega datos como el total de mensajes, el total de piezas del calendario y las categorías. Luego, el frontend consulta esa ruta y muestra el resumen en la página.
+
+7. ¿Por qué los mensajes no están escritos directamente en el HTML?
+
+Respuesta: Porque los mensajes se cargan de forma dinámica desde la API propia del proyecto. Esto permite que la información pueda cambiar en los archivos JSON y luego aparecer en el tablero sin tener que escribir todos los mensajes directamente en index.html.
+
+8. ¿Qué función cumple fetch?
+
+Respuesta: Fetch cumple la función de consultar una ruta del backend desde el frontend. Por ejemplo, fetch("/api/mensajes") solicita los mensajes al servidor.
+
+9. ¿Qué función cumplen async y await?
+
+Respuesta: Async permite crear funciones que trabajan con respuestas que toman tiempo, y await permite esperar esas respuestas antes de continuar. Esto ayuda a que el código cargue los datos de forma ordenada.
+
+10. Conclusión:
+
+Respuesta: La integración Frontend-Backend permite que el mini-sitio no sea una página estática, sino un proyecto que consulta datos desde una API propia y los muestra dinámicamente. Esto ayuda a organizar mejor la información comunitaria y a comprobar que lo que aparece en pantalla viene de datos entregados por el backend.
