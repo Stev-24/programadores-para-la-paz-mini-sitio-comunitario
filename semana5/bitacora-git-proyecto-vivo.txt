@@ -69,6 +69,7 @@ Después regresé a mi rama personal steven_diaz con git checkout steven_diaz e 
 En la parte del mini-sitio, revisé los archivos public/index.html, public/app.js y public/styles.css. Como no existía el archivo styles.css, lo creé dentro de la carpeta public y lo conecté con index.html mediante la línea <link rel="stylesheet" href="styles.css">. También modifiqué un texto visible del tablero para presentarlo como una vitrina comunitaria clara, responsable y útil para la comunidad.
 
 Esta clase me permitió entender que el tablero de mensajes no solo debe funcionar técnicamente, sino que también debe ser claro, legible, accesible y cuidadoso con los datos que muestra públicamente.
+
 Actualización Clase 23 – Integración Frontend-Backend y API propia
 
 En la Clase 23 continué trabajando sobre el mismo repositorio único de la Semana 5, sin volver a clonar el proyecto. Primero verifiqué el estado del repositorio con git status. Luego cambié a la rama main con git checkout main y actualicé el proyecto con git pull --ff-only origin main. Después regresé a mi rama personal steven_diaz con git checkout steven_diaz e integré los cambios de main mediante git merge main.
@@ -78,3 +79,15 @@ En esta clase revisé la integración entre el frontend y el backend del mini-si
 Durante la práctica agregué la ruta /api/resumen en server.js, incorporé el botón Cargar resumen en public/index.html y añadí la función correspondiente en public/app.js para mostrar el resumen del proyecto comunitario. También se presentaron errores que fueron corregidos, como una constante duplicada en app.js, una ruta que inicialmente respondía 404 y el puerto 3000 ocupado por terminales abiertas.
 
 Esta clase me permitió comprender que el frontend y el backend deben trabajar juntos: el backend organiza y entrega los datos en formato JSON, mientras el frontend los consulta y los convierte en información visible para la comunidad. También entendí que los mensajes dinámicos deben mantener criterios de comunicación responsable, revisión de fuentes, claridad y lenguaje no estigmatizante.
+
+Actualización Clase 24 – README, uso verificable de IA y login pedagógico
+
+En la Clase 24 continué trabajando sobre el mismo repositorio único de la Semana 5, sin volver a clonar el proyecto. Primero verifiqué el estado del repositorio con git status. Luego actualicé el proyecto desde main y regresé a mi rama personal steven_diaz para continuar el trabajo.
+
+En esta clase revisé y mejoré el archivo README.md con el propósito del proyecto, tecnologías utilizadas, instalación, ejecución, rutas de la API, flujo frontend-backend, flujo de ramas, seguridad y evidencia del trabajo. Esta documentación permite que otra persona pueda comprender, ejecutar y probar el mini-sitio comunitario.
+
+También trabajé el login pedagógico. En server.js agregué la ruta POST /api/login, la cual recibe usuario y clave de demostración. En public/index.html agregué el formulario de login y en public/app.js incorporé la función hacerLogin, usando fetch, method: "POST", JSON.stringify y localStorage.setItem para guardar un token de demostración cuando el ingreso es correcto.
+
+Probé el login con usuario docente y clave demo, y también con una clave incorrecta. El login funcionó correctamente y se mantuvo como una práctica educativa, sin usar credenciales reales ni información sensible.
+
+Finalmente, completé los archivos de la carpeta semana5 relacionados con uso verificable de IA, checklist del README, procedimiento de ejecución, pruebas del login pedagógico y reflexión sobre transferencia tecnológica. Esta clase me permitió comprender que documentar también es una forma de transparencia y que la IA puede apoyar el proceso, siempre que todo se verifique en el proyecto real.

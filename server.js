@@ -57,6 +57,30 @@ app.get("/api/resumen", (req, res) => {
   }
 })
 
+app.post("/api/login", (req, res) => {
+  const usuario = req.body.usuario
+  const clave = req.body.clave
+
+  if (!usuario || !clave) {
+    return res.status(400).json({
+      mensaje: "Falta usuario o clave. Completa ambos campos."
+    })
+  }
+
+  if (usuario === "docente" && clave === "demo") {
+    return res.json({
+      mensaje: "Login pedagógico correcto.",
+      usuario: "docente",
+      rol: "editor",
+      token: "token-demostracion-clase-24"
+    })
+  }
+
+  res.status(401).json({
+    mensaje: "Usuario o clave de demostración incorrectos."
+  })
+})
+
 app.use((req, res) => {
   res.status(404).json({
     mensaje: "Ruta no encontrada. Revisa la dirección solicitada."
@@ -70,4 +94,5 @@ app.listen(puerto, () => {
   console.log("GET /api/mensajes")
   console.log("GET /api/calendario")
   console.log("GET /api/resumen")
-}) 
+  console.log("POST /api/login")
+})

@@ -11,7 +11,7 @@
     <h1>Mini-sitio comunitario</h1>
 
     <p>
-      Este proyecto se trabajará durante toda la Semana 5. El mini-sitio consulta mensajes y calendario editorial desde una API.
+      Este proyecto se trabajará durante toda la Semana 5. El mini-sitio consulta mensajes, calendario editorial y resumen desde una API propia.
     </p>
 
     <section>
@@ -25,29 +25,50 @@
     </section>
 
     <section>
-      <h2>Tablero de mensajes comunitarios</h2>      
+      <h2>Tablero de mensajes comunitarios</h2>
       <p>
-  Esta sección funciona como una vitrina comunitaria para compartir mensajes claros,
-  responsables y útiles para la comunidad.
-     </p>
+        Esta sección funciona como una vitrina comunitaria para compartir mensajes claros,
+        responsables y útiles para la comunidad.
+      </p>
       <button id="btnMensajes">Cargar mensajes</button>
       <div id="contenedorMensajes" class="tablero">Aquí aparecerán los mensajes comunitarios.</div>
     </section>
 
     <section>
       <h2>Calendario editorial</h2>
+      <p>
+        Esta sección permite consultar las piezas planeadas para la difusión responsable del proyecto.
+      </p>
       <button id="btnCalendario">Cargar calendario</button>
-      <div id="contenedorCalendario">Aquí aparecerán las piezas del calendario editorial.</div>
+      <div id="contenedorCalendario" class="tablero">Aquí aparecerán las piezas del calendario editorial.</div>
     </section>
 
     <section>
-  <h2>Resumen del proyecto comunitario</h2>
-  <p>
-    Esta sección muestra un resumen generado desde la API propia del mini-sitio.
-  </p>
-  <button id="btnResumen">Cargar resumen</button>
-  <div id="contenedorResumen" class="tablero">Aquí aparecerá el resumen del proyecto.</div>
-</section>
+      <h2>Resumen del proyecto comunitario</h2>
+      <p>
+        Esta sección muestra un resumen generado desde la API propia del mini-sitio.
+      </p>
+      <button id="btnResumen">Cargar resumen</button>
+      <div id="contenedorResumen" class="tablero">Aquí aparecerá el resumen del proyecto.</div>
+    </section>
+
+    <section>
+      <h2>Login pedagógico</h2>
+      <p>
+        Este formulario es una práctica educativa para comprender cómo el frontend
+        envía datos al backend mediante una ruta POST. No utiliza credenciales reales.
+      </p>
+
+      <label for="usuario">Usuario:</label>
+      <input type="text" id="usuario" placeholder="Escribe el usuario">
+
+      <label for="clave">Clave:</label>
+      <input type="password" id="clave" placeholder="Escribe la clave">
+
+      <button id="btnLogin">Ingresar</button>
+
+      <p id="mensajeLogin">Aquí aparecerá el resultado del login pedagógico.</p>
+    </section>
 
     <section>
       <h2>Difusión responsable</h2>

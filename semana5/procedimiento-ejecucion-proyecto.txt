@@ -1,0 +1,70 @@
+Procedimiento de ejecución del proyecto – Clase 24
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 16 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+1. ¿Cuál es el nombre del proyecto?
+
+Respuesta: Programadores para la Paz – Mini-sitio comunitario.
+
+2. ¿En qué carpeta se trabaja el proyecto?
+
+Respuesta: El proyecto se trabaja en la carpeta programadores-para-la-paz-mini-sitio-comunitario.
+
+3. ¿Cuál es el primer paso antes de ejecutar el proyecto?
+
+Respuesta: El primer paso es verificar que se está en la carpeta correcta del proyecto, donde aparecen archivos como server.js, package.json, public y data.
+
+4. ¿Qué comando se usa para instalar dependencias?
+
+Respuesta: npm install
+
+5. ¿Qué comando se usa para ejecutar el mini-sitio?
+
+Respuesta: npm run sitio
+
+6. ¿Qué dirección se abre en el navegador?
+
+Respuesta: http://localhost:3000
+
+7. ¿Qué rutas de la API se deben probar?
+
+Respuesta:
+- http://localhost:3000/api/mensajes
+- http://localhost:3000/api/calendario
+- http://localhost:3000/api/resumen
+
+8. ¿Qué funcionalidad nueva se prueba en la Clase 24?
+
+Respuesta: Se prueba el login pedagógico mediante la ruta POST /api/login, usando usuario y clave de demostración.
+
+9. ¿Qué usuario y clave se usan para probar el login pedagógico?
+
+Respuesta:
+Usuario: docente
+Clave: demo
+
+10. ¿Qué debe aparecer cuando el login es correcto?
+
+Respuesta: Debe aparecer el mensaje “Login pedagógico correcto.”
+
+11. ¿Qué debe aparecer cuando la clave es incorrecta?
+
+Respuesta: Debe aparecer el mensaje “Usuario o clave de demostración incorrectos.”
+
+12. ¿Qué se debe hacer si el servidor no inicia?
+
+Respuesta: Se debe revisar que no haya otra terminal usando el puerto 3000. Si hay un servidor abierto, se detiene con Ctrl + C y luego se vuelve a ejecutar npm run sitio.
+
+13. ¿Qué se debe hacer después de modificar server.js?
+
+Respuesta: Se debe guardar el archivo, detener el servidor con Ctrl + C y volver a ejecutar npm run sitio para que los cambios se apliquen.
+
+14. ¿Por qué este procedimiento ayuda a la transparencia del proyecto?
+
+Respuesta: Porque permite que otra persona entienda cómo instalar, ejecutar, probar y revisar el mini-sitio sin depender únicamente de quien lo desarrolló.
+
+15. Conclusión:
+
+Respuesta: Este procedimiento permite ejecutar el proyecto de forma ordenada, probar las rutas de la API, verificar el login pedagógico y confirmar que el mini-sitio funciona correctamente antes de hacer commit y push.

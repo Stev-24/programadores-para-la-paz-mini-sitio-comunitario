@@ -1,0 +1,41 @@
+Registro de uso de IA verificable – Clase 24
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 16 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+1. ¿Para qué se usó la IA en esta clase?
+
+Respuesta: La IA se usó como apoyo para organizar la documentación del README, mejorar la redacción de algunos apartados, revisar el flujo de trabajo del proyecto y orientar la construcción del login pedagógico.
+
+2. ¿Qué tipo de información se consultó con IA?
+
+Respuesta: Se consultaron explicaciones sobre cómo estructurar un README, cómo describir las rutas de una API propia, cómo explicar el flujo frontend-backend y cómo registrar pruebas del login pedagógico.
+
+3. ¿Qué información no se compartió con IA?
+
+Respuesta: No se compartieron contraseñas reales, tokens reales, credenciales personales, datos privados, información sensible de la comunidad ni enlaces privados.
+
+4. ¿Cómo se verificó lo sugerido por la IA?
+
+Respuesta: Cada sugerencia fue revisada directamente en el proyecto real. Se verificó que las rutas existieran en server.js, que los botones estuvieran en index.html, que las funciones estuvieran en app.js y que el mini-sitio funcionara en http://localhost:3000.
+
+5. ¿Qué parte del proyecto fue revisada después de usar IA?
+
+Respuesta: Se revisó README.md, server.js, public/index.html, public/app.js y el funcionamiento del login pedagógico desde el navegador.
+
+6. ¿La IA reemplazó la prueba del proyecto?
+
+Respuesta: No. La IA solo sirvió como apoyo. Las pruebas se hicieron directamente en el proyecto, ejecutando el servidor, abriendo el mini-sitio y verificando las respuestas de las rutas y del login.
+
+7. ¿Qué riesgo existe si se usa IA sin verificar?
+
+Respuesta: Existe el riesgo de aceptar código incorrecto, rutas mal ubicadas, explicaciones que no coincidan con el proyecto real o información que no funcione al ejecutarla.
+
+8. ¿Por qué es importante verificar todo en el proyecto real?
+
+Respuesta: Porque solo al probar el proyecto se puede confirmar que el código funciona, que las rutas responden, que los botones hacen lo esperado y que la documentación corresponde a lo que realmente se construyó.
+
+9. Conclusión:
+
+Respuesta: El uso de IA puede ser útil para organizar ideas y mejorar la documentación, pero siempre debe verificarse en el proyecto real. En esta clase, la IA fue un apoyo, pero la evidencia principal fue probar el funcionamiento del mini-sitio, el README y el login pedagógico.

@@ -1,0 +1,99 @@
+Pruebas de login pedagógico – Clase 24
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 16 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+Prueba 1: Verificar rutas existentes de la API
+
+Acción:
+Se probaron las rutas GET /api/mensajes, GET /api/calendario y GET /api/resumen desde el navegador.
+
+Resultado esperado:
+Cada ruta debe responder con información en formato JSON.
+
+Resultado observado:
+Las rutas respondieron correctamente con los datos correspondientes del proyecto.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 2: Verificar que existe la ruta POST /api/login
+
+Acción:
+Se revisó el archivo server.js para identificar la ruta app.post("/api/login", ...).
+
+Resultado esperado:
+El backend debe tener una ruta POST /api/login para recibir usuario y clave de demostración.
+
+Resultado observado:
+La ruta POST /api/login fue agregada correctamente en server.js.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 3: Login con credenciales correctas
+
+Acción:
+Desde el formulario del mini-sitio se ingresó:
+
+Usuario: docente
+Clave: demo
+
+Resultado esperado:
+Debe aparecer el mensaje “Login pedagógico correcto.”
+
+Resultado observado:
+El sistema mostró el mensaje “Login pedagógico correcto.”
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 4: Login con clave incorrecta
+
+Acción:
+Desde el formulario del mini-sitio se ingresó:
+
+Usuario: docente
+Clave: 123
+
+Resultado esperado:
+Debe aparecer el mensaje “Usuario o clave de demostración incorrectos.”
+
+Resultado observado:
+El sistema mostró el mensaje “Usuario o clave de demostración incorrectos.”
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 5: Verificación del frontend
+
+Acción:
+Se revisó el archivo public/app.js para identificar hacerLogin, fetch, method: "POST", JSON.stringify y localStorage.setItem.
+
+Resultado esperado:
+El frontend debe enviar usuario y clave al backend mediante fetch y guardar el token de demostración si la respuesta es correcta.
+
+Resultado observado:
+El archivo app.js contiene la función hacerLogin, envía los datos con POST, usa JSON.stringify y guarda el token de demostración con localStorage.setItem.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Prueba 6: Seguridad del login pedagógico
+
+Acción:
+Se verificó que el login usara únicamente usuario y clave de demostración.
+
+Resultado esperado:
+No deben usarse credenciales reales, contraseñas personales ni información sensible.
+
+Resultado observado:
+El login solo usa las credenciales de demostración: usuario docente y clave demo.
+
+¿Funcionó?
+Respuesta: Sí, funcionó correctamente.
+
+Conclusión:
+
+El login pedagógico permitió comprender cómo el frontend envía datos al backend mediante una ruta POST y cómo el servidor responde según la información recibida. También se comprobó que este login es solo educativo y no debe usarse como autenticación real ni manejar datos sensibles.

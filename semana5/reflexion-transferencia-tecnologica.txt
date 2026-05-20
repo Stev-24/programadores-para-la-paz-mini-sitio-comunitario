@@ -1,0 +1,13 @@
+Reflexión sobre transferencia tecnológica – Clase 24
+
+Nombre del estudiante: Stiven Díaz
+Fecha: 16 de mayo de 2026
+Nombre de la rama: steven_diaz
+
+Escribe una reflexión de 8 a 10 líneas respondiendo:
+
+¿Por qué documentar un proyecto y usar IA de forma verificable ayuda a la transferencia tecnológica?
+
+Respuesta:
+
+Documentar un proyecto ayuda a la transferencia tecnológica porque permite que otra persona pueda entender qué hace el sistema, cómo se instala, cómo se ejecuta y cómo se prueba. En este caso, el README permite explicar el propósito del mini-sitio comunitario, las tecnologías usadas, las rutas de la API y el funcionamiento del login pedagógico. También ayuda a mantener transparencia, porque muestra qué información se maneja y qué cuidados de seguridad deben tenerse. Usar IA puede apoyar la redacción, la organización de pasos y la explicación de conceptos, pero no reemplaza la verificación en el proyecto real. Por eso es importante revisar que lo sugerido funcione en server.js, index.html, app.js y en el navegador. Además, no se deben compartir con IA contraseñas reales, tokens reales ni información sensible. En conclusión, documentar y verificar permite que el conocimiento no se quede solo en quien programó, sino que pueda ser revisado, entendido y continuado por otras personas de forma responsable.

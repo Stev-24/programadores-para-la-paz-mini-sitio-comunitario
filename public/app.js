@@ -1,22 +1,39 @@
 const btnMensajes = document.getElementById("btnMensajes")
 const btnCalendario = document.getElementById("btnCalendario")
 const btnResumen = document.getElementById("btnResumen")
+const btnLogin = document.getElementById("btnLogin")
 
 const contenedorMensajes = document.getElementById("contenedorMensajes")
 const contenedorCalendario = document.getElementById("contenedorCalendario")
 const contenedorResumen = document.getElementById("contenedorResumen")
 
-btnMensajes.addEventListener("click", () => {
-  cargarMensajes()
-})
+const usuario = document.getElementById("usuario")
+const clave = document.getElementById("clave")
+const mensajeLogin = document.getElementById("mensajeLogin")
 
-btnCalendario.addEventListener("click", () => {
-  cargarCalendario()
-})
+if (btnMensajes) {
+  btnMensajes.addEventListener("click", () => {
+    cargarMensajes()
+  })
+}
 
-btnResumen.addEventListener("click", () => {
-  cargarResumen()
-})
+if (btnCalendario) {
+  btnCalendario.addEventListener("click", () => {
+    cargarCalendario()
+  })
+}
+
+if (btnResumen) {
+  btnResumen.addEventListener("click", () => {
+    cargarResumen()
+  })
+}
+
+if (btnLogin) {
+  btnLogin.addEventListener("click", () => {
+    hacerLogin()
+  })
+}
 
 async function cargarMensajes() {
   try {
@@ -27,17 +44,16 @@ async function cargarMensajes() {
 
     for (const mensaje of mensajes) {
       const bloque = document.createElement("div")
+      bloque.classList.add("tarjeta-mensaje")
 
       bloque.innerHTML = `
         <h3>${mensaje.titulo}</h3>
         <p>${mensaje.mensaje}</p>
-        <p>Categoría: ${mensaje.categoria}</p>
-        <p>Audiencia: ${mensaje.audiencia}</p>
-        <p>Tono: ${mensaje.tono}</p>
-        <p>Llamado a la acción: ${mensaje.llamadoAccion}</p>
-        <p>Fuente: ${mensaje.fuente}</p>
-        <p>Revisión editorial: ${mensaje.revisionEditorial}</p>
-        <hr>
+        <p><strong>Categoría:</strong> ${mensaje.categoria}</p>
+        <p><strong>Audiencia:</strong> ${mensaje.audiencia}</p>
+        <p><strong>Tono:</strong> ${mensaje.tono}</p>
+        <p><strong>Llamado a la acción:</strong> ${mensaje.llamadoAccion}</p>
+        <p><strong>Fuente:</strong> ${mensaje.fuente}</p>
       `
 
       contenedorMensajes.appendChild(bloque)
@@ -56,22 +72,20 @@ async function cargarCalendario() {
 
     for (const pieza of calendario) {
       const bloque = document.createElement("div")
+      bloque.classList.add("tarjeta-mensaje")
 
       bloque.innerHTML = `
         <h3>Semana ${pieza.semana} - ${pieza.dia}</h3>
-        <p>Fecha: ${pieza.fecha}</p>
-        <p>Tema: ${pieza.tema}</p>
-        <p>Tipo de pieza: ${pieza.tipoPieza}</p>
-        <p>Pieza: ${pieza.pieza}</p>
-        <p>Canal: ${pieza.canal}</p>
-        <p>Público objetivo: ${pieza.publicoObjetivo}</p>
-        <p>Propósito: ${pieza.proposito}</p>
-        <p>Tono: ${pieza.tono}</p>
-        <p>Llamado a la acción: ${pieza.llamadoAccion}</p>
-        <p>Fuente: ${pieza.fuente}</p>
-        <p>Responsable: ${pieza.responsable}</p>
-        <p>Observaciones: ${pieza.observaciones}</p>
-        <hr>
+        <p><strong>Fecha:</strong> ${pieza.fecha}</p>
+        <p><strong>Tema:</strong> ${pieza.tema}</p>
+        <p><strong>Tipo de pieza:</strong> ${pieza.tipoPieza}</p>
+        <p><strong>Pieza:</strong> ${pieza.pieza}</p>
+        <p><strong>Canal:</strong> ${pieza.canal}</p>
+        <p><strong>Público objetivo:</strong> ${pieza.publicoObjetivo}</p>
+        <p><strong>Propósito:</strong> ${pieza.proposito}</p>
+        <p><strong>Tono:</strong> ${pieza.tono}</p>
+        <p><strong>Llamado a la acción:</strong> ${pieza.llamadoAccion}</p>
+        <p><strong>Fuente:</strong> ${pieza.fuente}</p>
       `
 
       contenedorCalendario.appendChild(bloque)
@@ -102,5 +116,33 @@ async function cargarResumen() {
     contenedorResumen.appendChild(tarjeta)
   } catch (error) {
     contenedorResumen.innerHTML = "No fue posible cargar el resumen del proyecto."
+  }
+}
+
+async function hacerLogin() {
+  try {
+    const datosLogin = {
+      usuario: usuario.value,
+      clave: clave.value
+    }
+
+    const respuesta = await fetch("/api/login", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(datosLogin)
+    })
+
+    const datos = await respuesta.json()
+
+    mensajeLogin.textContent = datos.mensaje
+
+    if (respuesta.ok) {
+      localStorage.setItem("tokenDemo", datos.token)
+      localStorage.setItem("rolDemo", datos.rol)
+    }
+  } catch (error) {
+    mensajeLogin.textContent = "No fue posible realizar el login pedagógico. Revisa el servidor."
   }
 }
