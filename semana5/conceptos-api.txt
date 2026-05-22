@@ -1,0 +1,24 @@
+Conceptos sobre API y ruta POST – Semana 5
+
+1. ¿Qué hace la ruta POST /reporte?
+
+La ruta POST /reporte permite recibir información enviada por el usuario o por otra aplicación. En este caso, recibe un mensaje dentro del cuerpo de la solicitud y responde con un objeto JSON que confirma que el reporte fue recibido.
+
+2. ¿Qué información recibe?
+
+Recibe un dato llamado mensaje, que llega en req.body.mensaje. Para que esto funcione, el servidor usa app.use(express.json()), lo cual permite leer información enviada en formato JSON.
+
+3. ¿Qué responde el servidor?
+
+El servidor responde un JSON con dos datos: el estado del reporte y el mensaje recibido. Por ejemplo, puede responder que el reporte fue recibido y devolver el contenido enviado.
+
+4. ¿Para qué podría servir en una aplicación comunitaria?
+
+Podría servir para que una comunidad envíe reportes, alertas, solicitudes, observaciones o mensajes importantes. Por ejemplo, una persona podría reportar una situación de convivencia, una necesidad del barrio, una actividad comunitaria o una alerta que requiera revisión.
+
+5. ¿Por qué no se prueba directamente escribiendo la URL en el navegador?
+
+Porque el navegador normalmente usa GET cuando se escribe una dirección. En cambio, POST se usa para enviar datos. Por eso esta ruta se puede probar con herramientas como Thunder Client, Postman o desde código JavaScript.
+
+Conclusión:
+La ruta POST /reporte permite comprender cómo un servidor puede recibir información enviada por los usuarios y responder de forma organizada. Este tipo de rutas es importante para crear servicios web más completos.

@@ -1,0 +1,22 @@
+Pruebas de rutas – Semana 5
+
+Ruta 1:
+http://localhost:3000
+
+Resultado observado:
+Al abrir esta ruta en el navegador aparece el mensaje “Servidor activo”. Esto indica que el servidor está funcionando correctamente y responde a la ruta principal.
+
+Ruta 2:
+http://localhost:3000/saludo
+
+Resultado observado:
+Al abrir esta ruta aparece el mensaje “Hola comunidad”. Esto demuestra que el servidor puede responder a una ruta diferente a la principal.
+
+Ruta 3:
+http://localhost:3000/mensaje/juan
+
+Resultado observado:
+Al abrir esta ruta aparece el mensaje “Hola juan”. Esto ocurre porque la ruta utiliza un parámetro llamado nombre y el servidor responde usando el valor escrito en la URL.
+
+Conclusión:
+Las rutas permiten que el servidor responda de diferentes formas según la dirección que el usuario visite. Esto ayuda a organizar mejor la información y las respuestas dentro de una aplicación web.
