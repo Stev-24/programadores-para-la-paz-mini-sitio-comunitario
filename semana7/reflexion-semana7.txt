@@ -1,0 +1,8 @@
+Es importante que las comunidades puedan registrar y consultar reportes o incidencias en una plataforma tecnológica porque esto permite organizar mejor las necesidades del territorio.
+Cuando los ciudadanos reportan una situación, la información puede quedar registrada de manera clara y estructurada.
+Esto facilita que las instituciones o líderes comunitarios identifiquen los problemas más frecuentes y puedan tomar decisiones oportunas.
+También permite hacer seguimiento a situaciones como daños en infraestructura, problemas ambientales o necesidades de seguridad.
+Consultar los reportes ayuda a conocer qué situaciones ya fueron registradas y evita repetir información.
+Además, una plataforma de este tipo fortalece la participación ciudadana y la comunicación entre comunidad e instituciones.
+Desde la programación, el uso de rutas GET y POST permite crear servicios que reciben, guardan y muestran información.
+Por eso, este tipo de herramientas tecnológicas puede aportar a comunidades más organizadas, participativas y responsables.

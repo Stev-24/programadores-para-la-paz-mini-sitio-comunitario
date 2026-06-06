@@ -1,0 +1,22 @@
+Al enviar una petición POST a la ruta http://localhost:3000/reportes con el siguiente JSON:
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+El servidor registra el reporte dentro del array reportes y le asigna un id automáticamente.
+
+Luego, al consultar la ruta GET http://localhost:3000/reportes, el servidor devuelve la lista de reportes registrados en memoria.
+
+Ejemplo de respuesta esperada:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Esto demuestra que la API puede recibir información nueva mediante POST y consultarla después mediante GET.
