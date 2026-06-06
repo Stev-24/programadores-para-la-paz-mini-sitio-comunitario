@@ -1,0 +1,8 @@
+Ejemplo de JSON que podría enviar un ciudadano para reportar una incidencia comunitaria:
+
+{
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+}
+
+Este ejemplo permite registrar de forma organizada el tipo de situación reportada y una descripción clara del problema.

@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada porque esto facilita la organización de los datos.
+Cuando la información se recibe en formato JSON, el sistema puede identificar con claridad cada dato enviado, como el nombre, el mensaje, el tipo de reporte o la descripción.
+Esto permite que las instituciones o comunidades respondan de manera más rápida y ordenada a las necesidades de las personas.
+Además, recibir información estructurada reduce errores, evita confusiones y mejora el seguimiento de los casos.
+En una plataforma comunitaria, esta función puede servir para reportar daños, problemas de seguridad, necesidades sociales o solicitudes de apoyo.
+También ayuda a construir servicios digitales más participativos, porque los ciudadanos pueden comunicarse directamente con el sistema.
+Desde la programación, el uso de req.body permite procesar los datos enviados por el usuario y devolver una respuesta clara.
+Por eso, aprender a recibir datos mediante peticiones POST es fundamental para crear aplicaciones útiles, organizadas y conectadas con la realidad de la comunidad.
