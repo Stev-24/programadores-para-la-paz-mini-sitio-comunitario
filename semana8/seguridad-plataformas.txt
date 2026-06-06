@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios en espacios públicos o repositorios abiertos.
+2. Proteger credenciales, contraseñas, tokens y claves de acceso.
+3. Usar conexiones seguras para evitar que la información sea interceptada.
+4. Registrar accesos y acciones importantes dentro de la plataforma.
+5. Limitar el acceso a información sensible según el rol de cada usuario.

@@ -1,0 +1,5 @@
+El comando uname -a muestra información general del sistema operativo y del entorno donde se está trabajando. En este caso, la terminal mostró información relacionada con MINGW64, el nombre del equipo, la versión del sistema, la arquitectura x86_64 y datos del entorno de ejecución.
+
+El comando whoami muestra el nombre del usuario actual que está ejecutando los comandos en la terminal. En este caso, el usuario identificado fue ASUS.
+
+Conocer esta información es útil cuando se administra un servidor porque permite identificar el sistema donde se está trabajando, la arquitectura del equipo y el usuario activo. Esto ayuda a verificar permisos, diagnosticar problemas, configurar servicios y aplicar medidas básicas de seguridad.

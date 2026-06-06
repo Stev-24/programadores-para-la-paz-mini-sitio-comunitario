@@ -1,0 +1,8 @@
+La seguridad digital es importante para proteger plataformas tecnológicas usadas por comunidades porque estas pueden manejar información sensible de las personas.
+Cuando una comunidad registra reportes, solicitudes o datos personales, es necesario garantizar que esa información no sea expuesta ni utilizada de forma inadecuada.
+Una plataforma insegura puede afectar la confianza de los ciudadanos y poner en riesgo sus datos.
+Por eso, es fundamental proteger contraseñas, credenciales y accesos al sistema.
+También es importante limitar quién puede ver o modificar información sensible.
+La seguridad digital permite que los procesos participativos sean más confiables, organizados y responsables.
+Además, ayuda a prevenir errores, accesos no autorizados y pérdida de información.
+En una plataforma comunitaria, cuidar los datos también es una responsabilidad ética con las personas que participan.
