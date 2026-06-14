@@ -1,0 +1,14 @@
+Ejecución del servidor – Semana 9
+
+Al ejecutar el comando node server.js, el servidor inicia y queda escuchando solicitudes en el puerto 3000. En la terminal aparece el mensaje “Servidor ejecutándose en puerto 3000”, lo cual indica que el proceso está activo.
+
+Cuando se visita la ruta http://localhost:3000, el navegador muestra el mensaje “Servidor activo y funcionando”. Esto confirma que la ruta principal responde correctamente.
+
+Cuando se visita la ruta http://localhost:3000/estado, el servidor responde con un objeto JSON que indica el estado del servicio. La respuesta esperada es:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+
+Esta prueba permite comprobar que el servidor puede responder tanto con texto simple como con datos estructurados en formato JSON.

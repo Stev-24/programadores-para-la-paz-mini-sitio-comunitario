@@ -1,0 +1,21 @@
+Componentes de un entorno servidor – Semana 9
+
+1. Sistema operativo
+
+El sistema operativo es la base donde se ejecutan los programas del servidor. Permite administrar recursos como memoria, archivos, red y procesos necesarios para que la aplicación funcione.
+
+2. Node.js
+
+Node.js permite ejecutar JavaScript fuera del navegador. En este proyecto se usa para levantar un servidor que responde solicitudes desde el navegador.
+
+3. Aplicación server.js
+
+El archivo server.js contiene el código principal del servidor. Allí se definen las rutas, las respuestas y el puerto en el que la aplicación queda escuchando solicitudes.
+
+4. Puerto
+
+El puerto es el punto de entrada por donde el servidor recibe solicitudes. En esta práctica se usa el puerto 3000, por eso las rutas se prueban desde http://localhost:3000.
+
+5. Logs
+
+Los logs son registros de actividad del servidor. Ayudan a identificar si el servidor inició correctamente, qué eventos ocurrieron y si se presentaron errores durante la ejecución.
