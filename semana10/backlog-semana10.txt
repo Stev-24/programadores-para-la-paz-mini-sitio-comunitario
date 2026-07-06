@@ -1,0 +1,29 @@
+Backlog básico de una solución comunitaria – Semana 10
+
+Proyecto: Sistema comunitario para registro y seguimiento de incidencias.
+
+Las historias de usuario se presentan de mayor a menor prioridad.
+
+Prioridad 1 – Alta
+
+Como ciudadano quiero registrar una incidencia comunitaria para dejar evidencia de la situación y facilitar su revisión.
+
+Prioridad 2 – Alta
+
+Como coordinador quiero recibir una notificación en Telegram cuando se registre una nueva incidencia para revisar oportunamente el sistema.
+
+Prioridad 3 – Media
+
+Como miembro del equipo quiero consultar los reportes registrados para hacer seguimiento a los casos y conocer su estado.
+
+Prioridad 4 – Media
+
+Como coordinador quiero actualizar el estado de cada reporte para informar si está pendiente, en revisión o atendido.
+
+Prioridad 5 – Baja
+
+Como integrante de la comunidad quiero consultar un resumen general de los reportes para conocer las situaciones más frecuentes sin acceder a información personal.
+
+Criterio de priorización:
+
+Primero se prioriza el registro de incidencias porque es la función principal de la solución. Luego se ubica la notificación al equipo responsable, seguida de la consulta y actualización de los reportes. Finalmente, se propone un resumen general como funcionalidad complementaria.

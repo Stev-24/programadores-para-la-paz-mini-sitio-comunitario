@@ -1,0 +1,37 @@
+Diseño de automatización con n8n y Telegram – Semana 10
+
+Nombre del flujo:
+
+Notificación de nuevo reporte comunitario.
+
+¿Qué evento activa el flujo?
+
+El flujo se activa cuando el sistema registra un nuevo reporte o incidencia comunitaria. n8n recibe una señal del sistema y comienza la automatización.
+
+¿Qué acción realiza n8n?
+
+n8n procesa la notificación y envía un mensaje a un canal o grupo de Telegram destinado al equipo responsable del seguimiento.
+
+¿Qué mensaje se enviaría a Telegram?
+
+“Se recibió un nuevo reporte comunitario. Ingrese al sistema para revisarlo y realizar el seguimiento correspondiente.”
+
+¿Qué información podría incluirse?
+
+La notificación podría incluir únicamente información general y no sensible, como:
+
+Número interno del reporte.
+Fecha y hora del registro.
+Categoría general de la incidencia.
+Estado inicial del caso.
+¿Qué información no debería enviarse por seguridad?
+
+No deben enviarse nombres completos, números de identificación, direcciones, teléfonos, correos personales, fotografías privadas, claves, tokens, datos de acceso ni información sensible de las personas involucradas.
+
+¿Por qué esta automatización sería útil?
+
+La automatización ayudaría a reducir el tiempo entre el registro del reporte y su revisión. También permitiría coordinar al equipo sin depender de que una persona revise manualmente el sistema todo el tiempo.
+
+Consideración de seguridad
+
+El flujo será únicamente de práctica y utilizará información ficticia o no sensible. Los tokens de Telegram, claves de API y archivos de configuración privada no deben publicarse en GitHub.

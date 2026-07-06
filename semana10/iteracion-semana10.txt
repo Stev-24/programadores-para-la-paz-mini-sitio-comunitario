@@ -1,0 +1,23 @@
+Definición de una iteración simple – Semana 10
+
+¿Qué dos tareas del backlog realizaría primero?
+
+La primera tarea sería crear el registro de incidencias comunitarias.
+
+La segunda tarea sería configurar una notificación en Telegram cuando se reciba un nuevo reporte.
+
+¿Por qué son las tareas más importantes?
+
+El registro de incidencias es la función principal del sistema, porque permite recibir y organizar la información de la comunidad. La notificación también es prioritaria porque ayuda a que el equipo conozca oportunamente la existencia de un nuevo reporte y pueda revisarlo.
+
+¿Qué significa que una tarea esté terminada?
+
+Una tarea está terminada cuando cumple su propósito, funciona correctamente, fue probada y quedó registrada como parte del proyecto.
+
+Definición de terminado:
+
+La funcionalidad cumple con lo solicitado en la historia de usuario.
+La tarea fue probada y no presenta errores evidentes.
+No utiliza ni expone datos personales o información sensible.
+Los cambios quedaron guardados y registrados en Git.
+La documentación necesaria fue actualizada.
