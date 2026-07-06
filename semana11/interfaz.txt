@@ -1,0 +1,11 @@
+Descripción de una interfaz básica – Semana 11
+
+La interfaz tendría una página principal clara y sencilla donde se puedan consultar las causas comunitarias disponibles. Cada causa se mostraría mediante una tarjeta con su título, descripción, categoría, fecha, estado y número total de apoyos.
+
+También tendría un formulario para crear una nueva causa comunitaria. Este formulario incluiría campos para escribir el título, la descripción, la categoría y la fecha. La opción de crear causas estaría disponible únicamente para usuarios autorizados.
+
+Cada tarjeta tendría un botón llamado “Apoyar causa”. Al presionarlo, el sistema registraría el apoyo en la base de datos y actualizaría el contador visible. Para evitar registros repetidos, el sistema podría verificar si el usuario ya apoyó esa causa.
+
+La plataforma también incluiría un formulario de login para identificar al usuario antes de permitirle realizar ciertas acciones. Los administradores podrían consultar una sección de gestión para revisar causas, actualizar estados y hacer seguimiento.
+
+La interfaz debe ser comprensible, accesible y adaptable a dispositivos móviles. No debe mostrar contraseñas, correos privados, documentos de identidad, teléfonos, direcciones ni otra información sensible de los usuarios.

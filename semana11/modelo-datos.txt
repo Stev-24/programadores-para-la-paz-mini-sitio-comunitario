@@ -1,0 +1,80 @@
+Modelo básico de datos para una plataforma comunitaria – Semana 11
+
+Entidad 1: Causa
+
+Campos principales:
+
+id
+titulo
+descripcion
+categoria
+fecha_creacion
+estado
+total_apoyos
+
+Propósito:
+
+Guardar las causas o iniciativas comunitarias que serán publicadas en la plataforma. Esta información permite identificar el tema de cada causa, conocer su descripción, consultar su estado y hacer seguimiento a la cantidad de apoyos recibidos.
+
+Ejemplo:
+
+id: 1
+titulo: Recuperación del parque comunitario
+descripcion: Iniciativa para mejorar las zonas verdes y los espacios recreativos del sector.
+categoria: Espacio público
+fecha_creacion: 2026-07-06
+estado: Activa
+total_apoyos: 15
+
+Entidad 2: Apoyo
+
+Campos principales:
+
+id
+causa_id
+usuario_id
+fecha
+estado
+
+Propósito:
+
+Registrar los apoyos que recibe cada causa comunitaria. El campo causa_id permite relacionar el apoyo con una causa específica, mientras que usuario_id permite identificar internamente qué usuario realizó la acción sin mostrar públicamente información privada.
+
+Ejemplo:
+
+id: 1
+causa_id: 1
+usuario_id: 8
+fecha: 2026-07-06
+estado: Registrado
+
+Entidad 3: Usuario
+
+Campos principales:
+
+id
+nombre_usuario
+correo
+clave_cifrada
+rol
+estado
+
+Propósito:
+
+Guardar la información necesaria para identificar a los usuarios y controlar su acceso a la plataforma. Las contraseñas no deben almacenarse como texto visible, sino mediante mecanismos seguros de protección.
+
+Ejemplo:
+
+id: 8
+nombre_usuario: ciudadano_demo
+correo: usuario@ejemplo.com
+clave_cifrada: valor_protegido
+rol: ciudadano
+estado: Activo
+
+Relaciones del modelo:
+
+Una causa puede recibir muchos apoyos.
+Cada apoyo pertenece a una causa.
+Un usuario puede apoyar diferentes causas.
+Los usuarios autorizados pueden crear o administrar causas según su rol.
