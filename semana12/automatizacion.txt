@@ -1,0 +1,31 @@
+Automatización del sistema “Petición en 3 Clics”
+
+Herramienta propuesta: n8n y Telegram.
+
+Evento que activa la automatización:
+La automatización se activa cuando una nueva causa es registrada correctamente en la plataforma.
+
+Proceso:
+El backend informa a n8n que se ha creado una causa. Luego, n8n organiza los datos permitidos y envía una notificación a un canal de Telegram administrado por el equipo comunitario.
+
+Mensaje enviado:
+“Nueva causa creada en la plataforma: recuperación del parque del barrio. Fecha de registro: 14 de julio de 2026. La causa ya se encuentra disponible para recibir apoyos”.
+
+Información que puede enviarse:
+
+Título público de la causa.
+Fecha de creación.
+Estado de la petición.
+Número de apoyos recibidos.
+
+Información que no debe enviarse:
+
+Números de cédula.
+Direcciones de residencia.
+Números telefónicos.
+Correos electrónicos personales.
+Contraseñas o datos de acceso.
+Comentarios sensibles.
+Información privada de los ciudadanos.
+
+La automatización debe utilizar solamente la información necesaria para comunicar el evento, protegiendo la privacidad y la seguridad de los participantes.

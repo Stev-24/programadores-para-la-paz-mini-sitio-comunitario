@@ -1,0 +1,10 @@
+Flujo del sistema “Petición en 3 Clics”
+
+Un ciudadano ingresa a la plataforma y registra una causa comunitaria.
+El sistema valida que la información necesaria esté completa.
+La causa queda almacenada en la base de datos y recibe un número de identificación.
+Otros ciudadanos consultan la causa y registran su apoyo.
+La plataforma almacena cada apoyo y actualiza automáticamente el número total de participantes.
+Cuando la causa alcanza el número de apoyos definido, el sistema organiza la información registrada.
+Finalmente, se genera un documento PDF con el título, la descripción, la fecha y la cantidad de apoyos recibidos.
+El documento puede descargarse y presentarse ante la entidad correspondiente.

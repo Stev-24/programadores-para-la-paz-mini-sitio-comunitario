@@ -1,0 +1,24 @@
+Modelo de datos del sistema “Petición en 3 Clics”
+
+Entidad: Causa
+
+id: identificador único de la causa.
+titulo: nombre breve que permite reconocer la petición.
+descripcion: explicación de la situación, necesidad o problema comunitario.
+fecha: día en el que la causa fue creada.
+estado: indica si la causa está activa, cerrada o en revisión.
+
+La entidad Causa sirve para almacenar la información principal de cada petición creada por la comunidad. Permite organizar las iniciativas y relacionarlas con los apoyos recibidos.
+
+Entidad: Apoyo
+
+id: identificador único del apoyo.
+causa_id: número que relaciona el apoyo con una causa específica.
+nombre: nombre de la persona que apoya la petición.
+fecha: día en el que se registró el apoyo.
+
+La entidad Apoyo sirve para registrar la participación de los ciudadanos. El campo causa_id permite saber a qué petición corresponde cada apoyo y calcular cuántas personas respaldan una causa.
+
+Relación entre las entidades:
+
+Una causa puede recibir muchos apoyos, pero cada apoyo pertenece solamente a una causa. Esta relación permite mantener organizada la información y realizar el conteo de participantes.
