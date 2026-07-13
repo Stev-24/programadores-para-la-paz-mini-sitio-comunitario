@@ -1,0 +1,9 @@
+Durante el curso aprendí que la tecnología puede facilitar la participación de las comunidades.
+Una aplicación sencilla puede ayudar a registrar necesidades, propuestas y apoyos ciudadanos.
+El backend permite recibir, validar y organizar la información ingresada por los usuarios.
+Las bases de datos ayudan a conservar los registros de manera estructurada y ordenada.
+También comprendí que los documentos pueden generarse automáticamente para formalizar una petición.
+Las automatizaciones permiten enviar avisos sin tener que realizar cada proceso manualmente.
+Sin embargo, estas herramientas deben utilizarse con responsabilidad y criterios de seguridad.
+Es fundamental solicitar únicamente los datos necesarios y proteger la privacidad de las personas.
+Considero que la tecnología puede fortalecer la organización comunitaria cuando responde a problemas reales y se utiliza de manera ética.
